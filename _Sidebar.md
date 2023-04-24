@@ -1,3 +1,3 @@
 This is a sidebar
-[[LTheory Documentation]]
-- [[Config]]
+- [[LTheory Documentation]]
+  - [[Config]]
