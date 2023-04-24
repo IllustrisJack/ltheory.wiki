@@ -1,1 +1,1 @@
-[Config]()
+[Config](https://github.com/IllustrisJack/ltheory/wiki/Config)
